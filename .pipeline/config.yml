@@ -1,0 +1,11 @@
+# Common DevOps Configuration v2 — pilot baseline
+project:
+  name: rcs-node-hello
+  group: "RCS E-Transfer"
+  profile: "Common DevOps Configuration v2"
+  runtime: "Node.js 20"
+checks:
+  dependency_audit: true
+  sonar_configuration: true
+  container_build: true
+  health_endpoint: "/health"
