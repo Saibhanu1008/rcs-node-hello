@@ -1,0 +1,14 @@
+{
+  "name": "rcs-node-hello",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hello World sample for RCS E-Transfer",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
